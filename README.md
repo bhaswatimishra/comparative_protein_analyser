@@ -1,6 +1,6 @@
 
 Comparative Protein Analyzer
-
+A Python-based bioinformatics tool that automatically retrieves protein sequences from UniProt and compares homologous proteins across species.
 Features
 
 🔹 Automatically fetches reviewed protein sequences from UniProt.
